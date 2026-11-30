@@ -7,23 +7,22 @@
      <style>
         .karta{background-color: gray;
             color:white;
-            border: 2px solid white;
+            border: 2px solid rgb(0, 0, 0);
             border-radius: 15px;
             padding: 10px; 
             margin: 10px;
             width: 200px;
           text-align: center;}
-        #karty{display: flex;
+        #Galeria{display: flex;
             gap:10px; 
             text-align: center;
             flex-wrap:wrap;
-            border: 4px solid white;
+            border: 4px solid rgb(0, 0, 0);
             border-radius: 15px;
-            max-width:  1445px;}
+            width:  1550px;}
         nav {
             background-color: gray;
             padding: 10px;
-            border: 4px solid black;
             border-radius: 10px;
             text-align: center;
             margin-bottom: 10px;
@@ -36,8 +35,8 @@
             <p> Tu nájdeš zopár slovenských športovcov a základné fakty o nich.</p>
 
     <nav> 
-        <a href="../index.html">moja live stránka</a> <br>
-        <a href="#Galeria">skoč na galériu</a> <br>
+        <a href="../index.html">domov</a> <br>
+        <a href="#galeria">skoč na galériu</a> <br>
         <a href="#Fakty">skoč na fakty</a> <br>
     
         <br>
@@ -45,62 +44,40 @@
     </nav>
       <hr>
     <br>
-    <h1 id="Galeria"><u>Galéria</u></h1>
-<div id="karty">
+    <h1 id="galeria"><u>Galéria</u></h1>
+<div id="Galeria">
 
-    <div class="karta" style="background-color: gray;
-                                    color:white;
-                                    padding: 8px;
-                                    margin: 6px;
-                                    border: 2px solid black;">
+    <div class="karta" >
             <img src ="../08_tema/obrazky/Marek_hamsik.jpg" alt="Marek Hamsik" width="150" height="150">
             <H2>Marek Hamšík</H2>
            
      </div>
    
-   <div class="karta" style="background-color: gray;
-                                    color:white;
-                                    padding: 8px;
-                                    margin: 6px;
-                                    border: 2px solid black;">
+   <div class="karta" >
             <img src ="../08_tema/obrazky/Peter_Sagan.jpg" alt="Peter Sagan" width="150" height="150">
             <H2>Peter Sagan</H2>
             
         </div>
 
-        <div class="karta" style="background-color: gray;
-                                    color:white;
-                                    padding: 8px;
-                                    margin: 6px;
-                                    border: 2px solid black;">
+        <div class="karta" >
             <img src ="../08_tema/obrazky/em_ zapletalova.jpg" alt="Ema Zapletalova" width="150" height="150">
             <H2>Ema Zapletalová</H2>
             
         </div>
         
-        <div class="karta" style="background-color: gray;
-                                color:white;
-                                padding: 8px;
-                                margin: 6px;
-                                border: 2px solid black;">
+        <div class="karta">
         <img src ="../08_tema/obrazky/petravlhova.jpg" alt="Petra VLhová" width="150" height="150">
         <H2>Petra Vlhová</H2>
         
         </div>
-        <div class="karta" style="background-color: gray;
-                                    color:white;
-                                    padding: 8px;
-                                    margin: 6px;
-                                    border: 2px solid black;">
+
+        <div class="karta" >
             <img src ="../08_tema/obrazky/Matej_toth.jpg" alt="Matej Toth" width="150" height="150">
             <H2>Matej Toth</H2>
            
         </div>
-        <div class="karta" style="background-color: gray;
-                                    color:white;
-                                    padding: 8px;
-                                    margin: 6px;
-                                    border: 2px solid black;">
+
+        <div class="karta">
             <img src ="../08_tema/obrazky/slafkovsky.jpg" alt="Juraj Slafkovský" width="150" height="150">
             <H2>slafkovský</H2>
            
@@ -111,36 +88,47 @@
 
     <h1 id="Fakty"><u>Fakty</u></h1>
 <br>
-    <h2>Marek Hamšík</h2>
-<p>Narodil sa 27. júla 1987 v Banskej Bystrici.</p>
-<p>Dlhé roky hrával za taliansky klub SSC Neapol.</p>
-<p>Je jedným z najlepších slovenských futbalistov.</p>
-<br>
+  <h2>Marek Hamšík</h2>
+<ul>
+    <li>Narodil sa 27. júla 1987 v Banskej Bystrici.</li>
+    <li>Dlhé roky hrával za taliansky klub SSC Neapol.</li>
+    <li>Je jedným z najlepších slovenských futbalistov.</li>
+</ul>
+
 <h2>Matej Tóth</h2>
-<p>Narodil sa 10. februára 1983 v Nitre.</p>
-<p>V roku 2016 získal zlatú olympijskú medailu v chôdzi na 50 km.</p>
-<p>V roku 2015 sa stal majstrom sveta v chôdzi.</p>
-<br>
+<ul>
+    <li>Narodil sa 10. februára 1983 v Nitre.</li>
+    <li>V roku 2016 získal zlatú olympijskú medailu v chôdzi na 50 km.</li>
+    <li>V roku 2015 sa stal majstrom sveta v chôdzi.</li>
+</ul>
+
 <h2>Juraj Slafkovský</h2>
-<p>Narodil sa 30. marca 2004 v Košiciach.</p>
-<p>V roku 2022 získal bronzovú medailu na olympiáde v Pekingu.</p>
-<p>V roku 2022 sa stal jednotkou draftu NHL.</p>
-<br>
+<ul>
+    <li>Narodil sa 30. marca 2004 v Košiciach.</li>
+    <li>V roku 2022 získal bronzovú medailu na olympiáde v Pekingu.</li>
+    <li>V roku 2022 sa stal jednotkou draftu NHL.</li>
+</ul>
+
 <h2>Peter Sagan</h2>
-<p>Narodil sa 26. januára 1990 v Žiline.</p>
-<p>Je trojnásobným majstrom sveta v cestnej cyklistike.</p>
-<p>Na Tour de France získal sedemkrát zelený dres.</p>
-<br>
+<ul>
+    <li>Narodil sa 26. januára 1990 v Žiline.</li>
+    <li>Je trojnásobným majstrom sveta v cestnej cyklistike.</li>
+    <li>Na Tour de France získal sedemkrát zelený dres.</li>
+</ul>
+
 <h2>Petra Vlhová</h2>
-<p>Narodila sa 13. júna 1995 v Liptovskom Mikuláši.</p>
-<p>V roku 2022 získala olympijské zlato v slalome.</p>
-<p>V sezóne 2020/2021 vyhrala celkové hodnotenie Svetového pohára.</p>
-<br>
+<ul>
+    <li>Narodila sa 13. júna 1 995 v Liptovskom Mikuláši.</li>
+    <li>V roku 2022 získala olympijské zlato v slalome.</li>
+    <li>V sezóne 2020/2021 vyhrala celkové hodnotenie Svetového pohára.</li>
+</ul>
+
 <h2>Emma Zapletalová</h2>
-<p>Narodila sa 24. marca 2000 v Nitre.</p>
-<p>Špecializuje sa na beh na 400 metrov cez prekážky.</p>
-<p>V roku 2025 získala bronzovú medailu na majstrovstvách sveta v Tokiu.</p>
-    
+<ul>
+    <li>Narodila sa 24. marca 2000 v Nitre.</li>
+    <li>Špecializuje sa na beh na 400 metrov cez prekážky.</li>
+    <li>V roku 2025 získala bronzovú medailu na majstrovstvách sveta v Tokiu.</li>
+</ul>
 
 </body>
 </html>
